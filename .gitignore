@@ -1,0 +1,14 @@
+# your content stays local
+notes/
+work/
+processed/*
+!processed/.gitkeep
+input/*
+!input/.gitkeep
+!input/*.example
+errors.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
