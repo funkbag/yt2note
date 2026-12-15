@@ -1,10 +1,11 @@
 # Copy this file to  input\<your-topic>.txt  (the file name becomes the topic folder).
 # One YouTube link per line. Lines starting with # are comments.
 #
-# Optional settings for this topic:
-# topic: one-sentence description used to tailor the action points
-# audio-lang: de
-# out-langs: en,es,de
-# hotwords: MRV, NDVI, agroforestry
+# Settings for this topic (all optional, but topic and glossary improve the notes a lot):
+# topic: what this topic is about, in a sentence or two (used for relevance rating and follow-ups)
+# glossary: MRV, NDVI, agroforestry, Kilifi
+# audio-lang: en
+# whisper-model: medium
+# out-langs: en
 
 https://www.youtube.com/watch?v=XXXXXXXXXXX

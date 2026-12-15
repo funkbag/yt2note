@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0
+- Notes: timestamps on every key point, turned into clickable `youtu.be/ID?t=` links; an outline for long videos;
+  channel, upload date and duration in the frontmatter and given to the model (so "this year" has a year).
+- Long videos: input-truncation detection (`llm_input_truncated`, token counts), automatic chunk size from the
+  context length LM Studio reports, one block of overlap between chunks, longer key-point lists for long videos.
+- Transcripts: repetition-loop detection and removal, `transcript_quality` in the frontmatter, default model `medium`.
+- Topic file: `# topic:` (description), `# glossary:` (names for WhisperX and the model), `# whisper-model:`.
+  The folder name is no longer used as the topic description. Relevance rating `core|indirect|off-topic`.
+- Action points are now research follow-ups (claims to verify, sources to find, people to contact).
+- English only by default; `--translate es,de` adds languages to existing notes later.
+- `--export-synthesis TOPIC` writes all notes of a topic into one file for a cross-paper synthesis.
+- Ads: `--sponsorblock-remove` replaced by a SponsorBlock lookup that drops transcript parts, so timestamps stay true.
+- Model answers are cached per prompt version, so old caches are not reused with new prompts.
+
 ## 1.0.2
 - Very long videos: the chunk notes are merged in groups before the final note is written, so the final
   request always fits the model's context (previously a multi-hour video could overflow it).
